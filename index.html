@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Python Playwright 互動教學</title>
+  <link rel="stylesheet" href="style.css?v=6" />
+</head>
+<body>
+  <!-- 手機頂部列 -->
+  <div class="topbar">
+    <button id="nav-toggle" class="icon-btn" type="button" aria-label="選單">☰</button>
+    <strong>Python Playwright 教學</strong>
+    <button id="theme-toggle-m" class="icon-btn" type="button" style="visibility:hidden">🌙</button>
+  </div>
+
+  <div class="overlay" id="overlay"></div>
+
+  <div class="layout">
+    <!-- 側欄 -->
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-logo">🎭</div>
+        <div>
+          <div class="brand-name">Python Playwright</div>
+          <div class="brand-sub">互動式教學系統</div>
+        </div>
+      </div>
+
+      <div class="progress-box">
+        <div class="progress-track">
+          <div class="progress-fill" id="progress-fill"></div>
+        </div>
+        <div class="progress-label" id="progress-label">完成 0 / 0 章</div>
+      </div>
+
+      <nav>
+        <ul class="chapter-list" id="chapter-list"></ul>
+      </nav>
+
+      <div class="sidebar-foot">
+        進度會自動儲存在本機瀏覽器
+      </div>
+    </aside>
+
+    <!-- 主內容 -->
+    <div class="main-area">
+      <main class="content" id="content"></main>
+    </div>
+  </div>
+
+  <!-- 桌機浮動主題切換 -->
+  <button id="theme-toggle" class="theme-fab" type="button" aria-label="切換主題">🌙</button>
+
+  <script src="content.js?v=6"></script>
+  <script src="highlighter.js?v=6"></script>
+  <script src="app.js?v=6"></script>
+</body>
+</html>

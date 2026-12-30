@@ -1,0 +1,34 @@
+# Claude Code 本機設定（含個人權限，不上傳）
+.claude/settings.local.json
+
+# 產出/暫存檔
+outputs/
+downloads/
+videos/
+temp/
+test-results/
+playwright-report/
+*.zip
+report*.html
+trace.zip
+
+# 測試產生的截圖
+*_evidence.png
+*_view.png
+shopping*.png
+cart_page.png
+demoqa_no_css.png
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# OS / 編輯器
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
